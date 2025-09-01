@@ -1,0 +1,22 @@
+{
+  "export_time": "2025-08-31T09:48:54.082264",
+  "summary": {
+    "total_successful": 0,
+    "total_failed": 1,
+    "success_rate": "0.00%"
+  },
+  "successful_accounts": [],
+  "failed_accounts": [
+    {
+      "username": "william3355",
+      "email": "wilsonjudith791@163.com",
+      "password": "5LZR$Nvv4pFEw9xm",
+      "confirmPassword": "5LZR$Nvv4pFEw9xm",
+      "first_name": "Aaron",
+      "last_name": "Humphrey",
+      "full_name": "Sarah Warren",
+      "phone": "353-442-9145x8771",
+      "failure_reason": "所有重试都失败"
+    }
+  ]
+}

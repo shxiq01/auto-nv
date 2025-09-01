@@ -1,0 +1,143 @@
+2025-08-31 09:06:45,174 - INFO - 开始批量注册 10 个账号，使用 3 个工作线程
+2025-08-31 09:06:45,177 - INFO - 尝试注册账号 olivia1128 (第 1/3 次)
+2025-08-31 09:06:47,178 - INFO - 尝试注册账号 young229 (第 1/3 次)
+2025-08-31 09:06:49,183 - INFO - 尝试注册账号 user_b97340f9 (第 1/3 次)
+2025-08-31 09:06:55,255 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:06:57,237 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:06:59,740 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:07:04,873 - WARNING - 未能找到字段: email
+2025-08-31 09:07:06,767 - WARNING - 未能找到字段: email
+2025-08-31 09:07:07,072 - INFO - 尝试注册账号 olivia1128 (第 2/3 次)
+2025-08-31 09:07:08,942 - INFO - 尝试注册账号 young229 (第 2/3 次)
+2025-08-31 09:07:09,274 - WARNING - 未能找到字段: email
+2025-08-31 09:07:11,468 - INFO - 尝试注册账号 user_b97340f9 (第 2/3 次)
+2025-08-31 09:07:18,146 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:07:20,684 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:07:22,283 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:07:27,665 - WARNING - 未能找到字段: email
+2025-08-31 09:07:30,126 - WARNING - 未能找到字段: email
+2025-08-31 09:07:31,746 - WARNING - 未能找到字段: email
+2025-08-31 09:07:31,851 - INFO - 尝试注册账号 olivia1128 (第 3/3 次)
+2025-08-31 09:07:34,309 - INFO - 尝试注册账号 young229 (第 3/3 次)
+2025-08-31 09:07:35,902 - INFO - 尝试注册账号 user_b97340f9 (第 3/3 次)
+2025-08-31 09:07:42,584 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:07:46,642 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:07:52,163 - WARNING - 未能找到字段: email
+2025-08-31 09:07:52,391 - ERROR - 账号 olivia1128 注册最终失败
+2025-08-31 09:07:52,391 - INFO - 尝试注册账号 matthew5849 (第 1/3 次)
+2025-08-31 09:07:56,224 - WARNING - 未能找到字段: email
+2025-08-31 09:07:56,450 - ERROR - 账号 user_b97340f9 注册最终失败
+2025-08-31 09:07:56,450 - INFO - 尝试注册账号 tlfsvjzo57 (第 1/3 次)
+2025-08-31 09:08:03,056 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:08:07,276 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:08:12,433 - WARNING - 未能找到字段: email
+2025-08-31 09:08:14,694 - INFO - 尝试注册账号 matthew5849 (第 2/3 次)
+2025-08-31 09:08:16,711 - WARNING - 未能找到字段: email
+2025-08-31 09:08:18,884 - INFO - 尝试注册账号 tlfsvjzo57 (第 2/3 次)
+2025-08-31 09:08:58,504 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:09:07,763 - WARNING - 未能找到字段: email
+2025-08-31 09:09:07,953 - ERROR - 账号 young229 注册最终失败
+2025-08-31 09:09:07,953 - INFO - 尝试注册账号 city615 (第 1/3 次)
+2025-08-31 09:09:17,951 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:09:19,050 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:09:27,165 - WARNING - 未能找到字段: email
+2025-08-31 09:09:28,324 - WARNING - 未能找到字段: email
+2025-08-31 09:09:30,484 - INFO - 尝试注册账号 city615 (第 2/3 次)
+2025-08-31 09:09:31,359 - INFO - 尝试注册账号 matthew5849 (第 3/3 次)
+2025-08-31 09:09:40,899 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:09:41,577 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:09:43,172 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:09:50,332 - WARNING - 未能找到字段: email
+2025-08-31 09:09:50,949 - WARNING - 未能找到字段: email
+2025-08-31 09:09:51,103 - ERROR - 账号 matthew5849 注册最终失败
+2025-08-31 09:09:51,103 - INFO - 尝试注册账号 user_ab767f0b (第 1/3 次)
+2025-08-31 09:09:52,370 - WARNING - 未能找到字段: email
+2025-08-31 09:09:54,495 - INFO - 尝试注册账号 city615 (第 3/3 次)
+2025-08-31 09:09:56,537 - INFO - 尝试注册账号 tlfsvjzo57 (第 3/3 次)
+2025-08-31 09:10:00,046 - ERROR - 注册账号时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-08-31 09:10:00,048 - ERROR - 注册账号时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-08-31 09:10:00,055 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107e1f020>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/09c8bd6fc1a7ec10f4719430cd7232c3
+2025-08-31 09:10:00,055 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107e1de10>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/398bc9b8e00352743e9b5382b7c05d9b/element
+2025-08-31 09:10:00,056 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107e1fac0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/bf55255d431d7d2f7a792bb0c26f9040
+2025-08-31 09:10:00,056 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107e1ff00>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/09c8bd6fc1a7ec10f4719430cd7232c3
+2025-08-31 09:10:00,057 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107e1f8a0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/398bc9b8e00352743e9b5382b7c05d9b/element
+2025-08-31 09:10:00,058 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107e1f130>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/09c8bd6fc1a7ec10f4719430cd7232c3
+2025-08-31 09:10:00,059 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107e1f680>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/bf55255d431d7d2f7a792bb0c26f9040
+2025-08-31 09:10:00,059 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107e1f460>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/398bc9b8e00352743e9b5382b7c05d9b/element
+2025-08-31 09:10:00,059 - ERROR - 账号 city615 注册最终失败
+2025-08-31 09:10:00,060 - INFO - 尝试注册账号 craig3869 (第 1/3 次)
+2025-08-31 09:10:00,060 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f60c00>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/bf55255d431d7d2f7a792bb0c26f9040
+2025-08-31 09:10:00,060 - ERROR - 注册账号时出错: HTTPConnectionPool(host='localhost', port=56197): Max retries exceeded with url: /session/398bc9b8e00352743e9b5382b7c05d9b/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f607c0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-08-31 09:10:00,066 - ERROR - 账号 tlfsvjzo57 注册最终失败
+2025-08-31 09:10:00,066 - INFO - 尝试注册账号 julia6192 (第 1/3 次)
+2025-08-31 09:10:00,073 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f61150>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/398bc9b8e00352743e9b5382b7c05d9b
+2025-08-31 09:10:00,077 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f616a0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/398bc9b8e00352743e9b5382b7c05d9b
+2025-08-31 09:10:00,080 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f618c0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/398bc9b8e00352743e9b5382b7c05d9b
+2025-08-31 09:10:01,247 - ERROR - 注册账号时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-08-31 09:10:01,247 - ERROR - 注册账号时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-08-31 09:10:01,250 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f62140>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/ed6eb129c7f164c4b86d4ad9d3f3645a
+2025-08-31 09:10:01,250 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f62580>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/62431576f48f4b9eed4f35842f1d9bea
+2025-08-31 09:10:01,252 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f62250>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/ed6eb129c7f164c4b86d4ad9d3f3645a
+2025-08-31 09:10:01,252 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f628b0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/62431576f48f4b9eed4f35842f1d9bea
+2025-08-31 09:10:01,252 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f62ad0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/ed6eb129c7f164c4b86d4ad9d3f3645a
+2025-08-31 09:10:01,253 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107f62cf0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/62431576f48f4b9eed4f35842f1d9bea
+2025-08-31 09:48:32,774 - INFO - 开始批量注册 1 个账号，使用 3 个工作线程
+2025-08-31 09:48:32,775 - INFO - 尝试注册账号 william3355 (第 1/3 次)
+2025-08-31 09:48:37,775 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:48:37,810 - INFO - 成功填写字段 email 使用选择器 input[name="user_email"]
+2025-08-31 09:48:37,880 - INFO - 成功填写字段 password 使用选择器 input[name="pass1"]
+2025-08-31 09:48:37,913 - INFO - 成功填写字段 confirmPassword 使用选择器 input[name="pass2"]
+2025-08-31 09:48:37,913 - ERROR - 注册账号时出错: name 'random' is not defined
+2025-08-31 09:48:39,992 - INFO - 尝试注册账号 william3355 (第 2/3 次)
+2025-08-31 09:48:45,193 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:48:45,226 - INFO - 成功填写字段 email 使用选择器 input[name="user_email"]
+2025-08-31 09:48:45,301 - INFO - 成功填写字段 password 使用选择器 input[name="pass1"]
+2025-08-31 09:48:45,333 - INFO - 成功填写字段 confirmPassword 使用选择器 input[name="pass2"]
+2025-08-31 09:48:45,333 - ERROR - 注册账号时出错: name 'random' is not defined
+2025-08-31 09:48:49,408 - INFO - 尝试注册账号 william3355 (第 3/3 次)
+2025-08-31 09:48:53,875 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:48:53,908 - INFO - 成功填写字段 email 使用选择器 input[name="user_email"]
+2025-08-31 09:48:53,979 - INFO - 成功填写字段 password 使用选择器 input[name="pass1"]
+2025-08-31 09:48:54,009 - INFO - 成功填写字段 confirmPassword 使用选择器 input[name="pass2"]
+2025-08-31 09:48:54,010 - ERROR - 注册账号时出错: name 'random' is not defined
+2025-08-31 09:48:54,082 - ERROR - 账号 william3355 注册最终失败
+2025-08-31 09:48:54,082 - INFO - 批量注册完成。成功: 0, 失败: 1
+2025-08-31 09:48:54,274 - INFO - 账号信息已导出到以下文件:
+2025-08-31 09:48:54,274 - INFO -   json: output/complete_accounts_20250831_094854.json
+2025-08-31 09:48:54,274 - INFO -   csv: output/successful_accounts_20250831_094854.csv
+2025-08-31 09:48:54,274 - INFO -   excel: output/accounts_report_20250831_094854.xlsx
+2025-08-31 09:48:54,274 - INFO -   credentials_txt: output/credentials_20250831_094854.txt
+2025-08-31 09:48:54,275 - INFO -   credentials_json: output/credentials_20250831_094854.json
+2025-08-31 09:50:01,221 - INFO - 开始批量注册 1 个账号，使用 3 个工作线程
+2025-08-31 09:50:01,223 - INFO - 尝试注册账号 food211 (第 1/3 次)
+2025-08-31 09:50:05,269 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 09:50:05,302 - INFO - 成功填写字段 email 使用选择器 input[name="user_email"]
+2025-08-31 09:50:05,368 - INFO - 成功填写字段 password 使用选择器 input[name="pass1"]
+2025-08-31 09:50:05,398 - INFO - 成功填写字段 confirmPassword 使用选择器 input[name="pass2"]
+2025-08-31 09:50:06,693 - WARNING - 检测到reCAPTCHA验证码，自动注册可能失败
+2025-08-31 09:50:22,045 - ERROR - 注册账号时出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-08-31 09:50:22,055 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x10723fd90>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/34775c06d45126d89dcdb5d0356c1758
+2025-08-31 09:50:22,056 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107378640>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/34775c06d45126d89dcdb5d0356c1758
+2025-08-31 09:50:22,057 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x107378770>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/34775c06d45126d89dcdb5d0356c1758
+2025-08-31 09:50:24,081 - INFO - 尝试注册账号 food211 (第 2/3 次)
+2025-08-31 10:06:44,578 - INFO - 开始批量注册 1 个账号，使用 3 个工作线程
+2025-08-31 10:06:44,580 - INFO - 尝试注册账号 court886 (第 1/3 次)
+2025-08-31 10:06:48,856 - INFO - 成功填写字段 username 使用选择器 input[name="user_login"]
+2025-08-31 10:06:48,908 - INFO - 成功填写字段 email 使用选择器 input[name="user_email"]
+2025-08-31 10:06:48,975 - INFO - 成功填写字段 password 使用选择器 input[name="pass1"]
+2025-08-31 10:06:49,006 - INFO - 成功填写字段 confirmPassword 使用选择器 input[name="pass2"]
+2025-08-31 10:06:50,443 - INFO - 检查reCAPTCHA验证码...
+2025-08-31 10:06:50,443 - INFO - 检测reCAPTCHA checkbox...
+2025-08-31 10:06:50,485 - INFO - 尝试直接点击checkbox...
+2025-08-31 10:07:02,937 - INFO - 成功点击checkbox: .g-recaptcha iframe
+2025-08-31 10:07:05,949 - INFO - 检测到reCAPTCHA响应token
+2025-08-31 10:07:07,384 - INFO - 点击提交按钮: input[name="wp-submit"]
+2025-08-31 10:07:10,403 - INFO - 注册成功: URL已变化
+2025-08-31 10:07:10,510 - INFO - 账号 court886 注册成功
+2025-08-31 10:07:10,510 - INFO - 批量注册完成。成功: 1, 失败: 0
+2025-08-31 10:07:10,576 - INFO - 账号信息已导出到以下文件:
+2025-08-31 10:07:10,576 - INFO -   json: output/complete_accounts_20250831_100710.json
+2025-08-31 10:07:10,576 - INFO -   csv: output/successful_accounts_20250831_100710.csv
+2025-08-31 10:07:10,576 - INFO -   excel: output/accounts_report_20250831_100710.xlsx
+2025-08-31 10:07:10,576 - INFO -   credentials_txt: output/credentials_20250831_100710.txt
+2025-08-31 10:07:10,576 - INFO -   credentials_json: output/credentials_20250831_100710.json

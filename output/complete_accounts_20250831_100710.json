@@ -1,0 +1,21 @@
+{
+  "export_time": "2025-08-31T10:07:10.510827",
+  "summary": {
+    "total_successful": 1,
+    "total_failed": 0,
+    "success_rate": "100.00%"
+  },
+  "successful_accounts": [
+    {
+      "username": "court886",
+      "email": "moorekathleen836@outlook.com",
+      "password": "oUAqh0jNfS%d",
+      "confirmPassword": "oUAqh0jNfS%d",
+      "first_name": "Olivia",
+      "last_name": "Dean",
+      "full_name": "Linda Meyer",
+      "phone": "208.867.6163x84337"
+    }
+  ],
+  "failed_accounts": []
+}
